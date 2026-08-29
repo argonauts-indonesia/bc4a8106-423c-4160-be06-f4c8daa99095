@@ -1,0 +1,76 @@
+{
+  "seo": {
+    "title": "Dsynergy — Agensi Kreatif, Rumah Produksi, dan Event Organizer",
+    "description": "Dsynergy merancang kampanye merek, produksi audio visual, dan pengalaman acara di Indonesia — dari strategi, produksi, hingga pelaksanaan di lapangan."
+  },
+  "hero": {
+    "eyebrow": "Agensi Kreatif · Rumah Produksi · Event Organizer",
+    "title": "Kami membangun momen yang diingat, bukan sekadar materi yang dilihat.",
+    "description": "Dsynergy menyatukan strategi, produksi, dan pelaksanaan acara dalam satu tim. Satu gagasan dijaga konsistensinya sejak papan cerita pertama sampai lampu panggung terakhir dimatikan.",
+    "primaryAction": { "id": "works", "label": "Lihat Karya", "href": "/works" },
+    "secondaryAction": { "id": "brief", "label": "Diskusikan Proyek", "href": "/contact" },
+    "meta": ["Periklanan", "Produksi Audio Visual", "Brand Experience", "Event Organizer"]
+  },
+  "manifesto": {
+    "eyebrow": "Cara Kami Bekerja",
+    "title": "Satu tim, satu tanggung jawab, dari gagasan sampai hari pelaksanaan.",
+    "body": [
+      "Banyak merek kehilangan energi idenya di ruang antara agensi, rumah produksi, dan penyelenggara acara. Setiap penyerahan pekerjaan menambah kompromi, dan hasil akhirnya jarang seutuh rencana awal.",
+      "Dsynergy menutup jarak itu. Perencana, sutradara, produser, dan tim lapangan kami duduk dalam proyek yang sama sejak hari pertama, sehingga keputusan kreatif selalu dibuat dengan pemahaman biaya, jadwal, dan kelayakan teknis."
+    ]
+  },
+  "capabilities": {
+    "eyebrow": "Kapabilitas",
+    "title": "Empat kemampuan yang saling menopang.",
+    "description": "Setiap kemampuan dapat berdiri sendiri, tetapi bekerja paling baik ketika dirangkai menjadi satu perjalanan merek yang utuh.",
+    "serviceIds": ["brand-campaign", "film-production", "brand-experience", "event-management"],
+    "action": { "id": "services", "label": "Pelajari seluruh layanan", "href": "/services" }
+  },
+  "featuredWorks": {
+    "eyebrow": "Karya Pilihan",
+    "title": "Pekerjaan yang harus berhasil pada hari pertamanya.",
+    "description": "Peluncuran, produksi, dan acara berskala nasional yang kami rancang dan jalankan bersama klien.",
+    "projectSlugs": [
+      "peluncuran-serentak-12-kota",
+      "panggung-utama-festival-musik",
+      "film-dokumenter-rantai-pasok"
+    ],
+    "action": { "id": "works", "label": "Lihat seluruh karya", "href": "/works" }
+  },
+  "impact": {
+    "eyebrow": "Rekam Jejak",
+    "title": "Skala yang sudah terbiasa kami tangani.",
+    "items": [
+      {
+        "id": "years",
+        "label": "Tahun beroperasi",
+        "value": "12",
+        "description": "Sejak 2013 menangani kebutuhan komunikasi merek nasional."
+      },
+      {
+        "id": "projects",
+        "label": "Proyek diselesaikan",
+        "value": "480+",
+        "description": "Kampanye, produksi konten, aktivasi, dan acara korporat."
+      },
+      {
+        "id": "cities",
+        "label": "Kota pelaksanaan",
+        "value": "34",
+        "description": "Jaringan mitra produksi dan vendor lapangan di seluruh Indonesia."
+      },
+      {
+        "id": "team",
+        "label": "Tim inti",
+        "value": "65",
+        "description": "Strategi, kreatif, produksi, dan manajemen acara dalam satu atap."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ada peluncuran, produksi, atau acara yang sedang Anda siapkan?",
+    "description": "Kirimkan garis besar kebutuhan Anda. Kami akan menanggapi dengan sudut pandang kreatif, perkiraan lingkup kerja, dan rekomendasi tahapan pelaksanaan.",
+    "primaryAction": { "id": "contact", "label": "Mulai Percakapan", "href": "/contact" },
+    "secondaryAction": { "id": "services", "label": "Lihat Layanan", "href": "/services" }
+  }
+}

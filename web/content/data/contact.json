@@ -1,0 +1,44 @@
+{
+  "seo": {
+    "title": "Kontak",
+    "description": "Hubungi Dsynergy untuk kebutuhan kampanye merek, produksi film, pengalaman merek, dan penyelenggaraan acara di Indonesia."
+  },
+  "hero": {
+    "eyebrow": "Kontak",
+    "title": "Mari bicarakan pekerjaan yang sedang Anda siapkan.",
+    "description": "Kami menanggapi setiap permintaan dengan sudut pandang kreatif awal, perkiraan lingkup kerja, dan tahapan pelaksanaan yang realistis.",
+    "primaryAction": {
+      "id": "email",
+      "label": "Kirim Email",
+      "href": "mailto:brief@dsynergy.co.id"
+    }
+  },
+  "briefing": {
+    "eyebrow": "Sebelum Menghubungi",
+    "title": "Informasi yang membantu kami menanggapi lebih cepat.",
+    "description": "Tidak semuanya wajib. Semakin lengkap gambaran awalnya, semakin akurat rekomendasi yang dapat kami berikan.",
+    "items": [
+      "Tujuan bisnis atau komunikasi yang ingin dicapai",
+      "Audiens utama dan wilayah pelaksanaan",
+      "Jenis kebutuhan: kampanye, produksi, pengalaman merek, atau acara",
+      "Perkiraan jadwal dan tanggal penting yang tidak dapat digeser",
+      "Rentang anggaran yang tersedia",
+      "Materi merek atau hasil riset yang sudah Anda miliki"
+    ]
+  },
+  "responseNote": "Permintaan yang masuk pada hari kerja kami tanggapi paling lambat dalam dua hari kerja.",
+  "cta": {
+    "title": "Butuh penanganan cepat untuk tenggat yang dekat?",
+    "description": "Hubungi nomor WhatsApp bisnis kami pada jam kerja agar permintaan Anda dapat langsung diteruskan ke penanggung jawab proyek.",
+    "primaryAction": {
+      "id": "whatsapp",
+      "label": "WhatsApp Bisnis",
+      "href": "https://wa.me/6281234567891"
+    },
+    "secondaryAction": {
+      "id": "works",
+      "label": "Lihat Karya",
+      "href": "/works"
+    }
+  }
+}

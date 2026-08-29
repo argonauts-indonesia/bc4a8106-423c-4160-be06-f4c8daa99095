@@ -1,0 +1,384 @@
+{
+  "projects": [
+    {
+      "slug": "peluncuran-serentak-12-kota",
+      "title": "Peluncuran Serentak di Dua Belas Kota",
+      "client": "Merek kopi kemasan nasional",
+      "category": "Kampanye Merek",
+      "year": "2025",
+      "location": "Jakarta dan sebelas kota lain",
+      "summary": "Peluncuran varian baru yang harus terasa serempak di dua belas kota dalam satu akhir pekan, dengan materi kampanye, aktivasi ritel, dan liputan media yang saling menguatkan.",
+      "cover": {
+        "id": "coffee-retail-display",
+        "url": "https://images.unsplash.com/photo-1766072866363-aaabeb462db3?auto=format&fit=crop&fm=webp&q=70&w=1600",
+        "alt": "Rak ritel dengan susunan kemasan kopi dan perlengkapan seduh",
+        "width": 2400,
+        "height": 1800,
+        "caption": "Referensi suasana display ritel untuk peluncuran produk."
+      },
+      "assets": [
+        {
+          "id": "coffee-packaging-wall",
+          "url": "https://images.unsplash.com/photo-1753791913923-c57ad5ff9c4c?auto=format&fit=crop&fm=webp&q=70&w=1600",
+          "alt": "Beragam kemasan kopi tersusun pada rak kayu",
+          "width": 1800,
+          "height": 2250,
+          "caption": "Eksplorasi visibilitas kemasan pada titik penjualan."
+        },
+        {
+          "id": "coffee-counter-detail",
+          "url": "https://images.unsplash.com/photo-1745564371204-aa1d83508ab5?auto=format&fit=crop&fm=webp&q=70&w=1600",
+          "alt": "Etalase kafe dengan produk kopi dan elemen display",
+          "width": 2400,
+          "height": 1350,
+          "caption": "Detail pengalaman pelanggan di area aktivasi."
+        }
+      ],
+      "scope": [
+        "Strategi kampanye",
+        "Produksi materi kunci",
+        "Aktivasi ritel",
+        "Manajemen lapangan"
+      ],
+      "sections": [
+        {
+          "id": "challenge",
+          "title": "Tantangan",
+          "body": [
+            "Klien memiliki jadwal distribusi yang tidak dapat digeser dan anggaran media yang lebih kecil daripada pesaing utamanya. Peluncuran harus terasa besar tanpa membeli ruang iklan sebesar kompetitor.",
+            "Dua belas kota memiliki karakter konsumsi dan jaringan ritel yang berbeda, sehingga satu format aktivasi tunggal berisiko gagal di sebagian wilayah."
+          ]
+        },
+        {
+          "id": "approach",
+          "title": "Pendekatan",
+          "body": [
+            "Kami menyusun satu gagasan pusat yang cukup lentur untuk diterjemahkan secara lokal, lalu membekukan elemen yang tidak boleh berubah: struktur pesan, tata warna, dan potongan utama filmnya.",
+            "Setiap kota menerima paket pelaksanaan yang sama isinya, tetapi dengan pilihan lokasi, mitra, dan jadwal yang ditentukan bersama tim penjualan wilayah."
+          ]
+        },
+        {
+          "id": "execution",
+          "title": "Eksekusi",
+          "body": [
+            "Produksi film kampanye, materi kanal sosial, dan perangkat ritel dikerjakan dalam satu rangkaian pengambilan gambar untuk menjaga konsistensi dan menekan biaya.",
+            "Tim lapangan kami mendampingi pembukaan di enam kota prioritas, sementara enam kota lain dijalankan mitra lokal dengan panduan pelaksanaan dan jalur eskalasi yang sama."
+          ]
+        }
+      ],
+      "impact": [
+        { "id": "cities", "label": "Kota berjalan serentak", "value": "12" },
+        { "id": "activation", "label": "Titik aktivasi ritel", "value": "148" },
+        { "id": "reach", "label": "Jangkauan kanal sosial", "value": "9,4 juta" }
+      ],
+      "seo": {
+        "title": "Peluncuran Serentak di Dua Belas Kota",
+        "description": "Studi kasus peluncuran varian baru merek kopi kemasan nasional di dua belas kota: strategi kampanye, produksi materi, dan aktivasi ritel oleh Dsynergy."
+      }
+    },
+    {
+      "slug": "panggung-utama-festival-musik",
+      "title": "Panggung Utama Festival Musik",
+      "client": "Penyelenggara festival tahunan",
+      "category": "Pengalaman Merek",
+      "year": "2024",
+      "location": "Bali",
+      "summary": "Perancangan dan pembangunan panggung utama beserta area pengalaman merek untuk festival tiga hari dengan kapasitas harian dua puluh ribu pengunjung.",
+      "cover": {
+        "id": "festival-orange-stage",
+        "url": "https://images.unsplash.com/photo-1773274157508-ddbf6074aa14?auto=format&fit=crop&fm=webp&q=70&w=1600",
+        "alt": "Panggung festival dengan sorot cahaya oranye dan penonton",
+        "width": 2400,
+        "height": 1800,
+        "caption": "Referensi skala panggung utama dan kepadatan audiens."
+      },
+      "assets": [
+        {
+          "id": "festival-bali-spotlight",
+          "url": "https://images.unsplash.com/photo-1681149341674-45fd772fd463?auto=format&fit=crop&fm=webp&q=70&w=1600",
+          "alt": "Penampil di panggung festival Bali di bawah sorot lampu",
+          "width": 1800,
+          "height": 2250,
+          "caption": "Studi tata cahaya dan fokus visual pada penampil."
+        },
+        {
+          "id": "festival-blue-crowd",
+          "url": "https://images.unsplash.com/photo-1745792820182-bba49ed8a0a4?auto=format&fit=crop&fm=webp&q=70&w=1600",
+          "alt": "Siluet penonton menghadap panggung dengan cahaya biru",
+          "width": 2400,
+          "height": 1350,
+          "caption": "Atmosfer malam dari garis pandang pengunjung."
+        }
+      ],
+      "scope": [
+        "Desain ruang dan panggung",
+        "Produksi instalasi",
+        "Integrasi teknis",
+        "Operasional lapangan"
+      ],
+      "sections": [
+        {
+          "id": "challenge",
+          "title": "Tantangan",
+          "body": [
+            "Panggung harus mengakomodasi tiga jenis pertunjukan dengan kebutuhan tata cahaya yang berbeda, sementara masa pembangunan di lokasi hanya tersedia lima hari.",
+            "Area pengalaman merek harus terbaca kuat di siang hari tanpa mengganggu alur keluar masuk penonton saat pergantian penampil."
+          ]
+        },
+        {
+          "id": "approach",
+          "title": "Pendekatan",
+          "body": [
+            "Struktur panggung dirancang modular dan diproduksi di Jakarta, sehingga pekerjaan di lokasi tinggal perakitan dan penyetelan teknis.",
+            "Zona merek diletakkan pada jalur perpindahan penonton, bukan di sudut mati, dan dirancang agar tetap berfungsi ketika kepadatan meningkat."
+          ]
+        },
+        {
+          "id": "execution",
+          "title": "Eksekusi",
+          "body": [
+            "Pemasangan berjalan dalam empat hari dengan dua regu bergantian, termasuk uji beban struktur dan gladi teknis penuh sebelum hari pertama.",
+            "Selama festival, tim kami menjaga operasional harian, penggantian materi, dan penanganan cuaca bersama koordinator keselamatan penyelenggara."
+          ]
+        }
+      ],
+      "impact": [
+        { "id": "visitors", "label": "Pengunjung harian", "value": "20.000" },
+        { "id": "buildtime", "label": "Masa pembangunan", "value": "4 hari" },
+        { "id": "downtime", "label": "Gangguan teknis panggung", "value": "0" }
+      ],
+      "seo": {
+        "title": "Panggung Utama Festival Musik",
+        "description": "Studi kasus perancangan panggung utama dan area pengalaman merek untuk festival musik tiga hari di Bali oleh Dsynergy."
+      }
+    },
+    {
+      "slug": "film-dokumenter-rantai-pasok",
+      "title": "Film Dokumenter Rantai Pasok",
+      "client": "Perusahaan agrikultur",
+      "category": "Produksi Film",
+      "year": "2025",
+      "location": "Sulawesi Selatan",
+      "summary": "Film dokumenter dua puluh menit tentang rantai pasok petani mitra, diproduksi untuk laporan keberlanjutan tahunan dan kanal komunikasi korporat.",
+      "cover": {
+        "id": "documentary-film-set",
+        "url": "https://images.unsplash.com/photo-1781127445209-f02336fa36a0?auto=format&fit=crop&fm=webp&q=70&w=1600",
+        "alt": "Kamera sinema dan kru bekerja di lokasi produksi film",
+        "width": 2400,
+        "height": 1800,
+        "caption": "Referensi kerja kru dan perangkat produksi dokumenter."
+      },
+      "assets": [
+        {
+          "id": "documentary-field-worker",
+          "url": "https://images.unsplash.com/photo-1777045453423-b9aaf76d6eb6?auto=format&fit=crop&fm=webp&q=70&w=1600",
+          "alt": "Petani bekerja di lahan berbunga dengan pepohonan tropis",
+          "width": 1800,
+          "height": 2250,
+          "caption": "Konteks kehidupan dan pekerjaan narasumber lapangan."
+        },
+        {
+          "id": "documentary-farm-landscape",
+          "url": "https://images.unsplash.com/photo-1767880408267-e9f64de1fe7a?auto=format&fit=crop&fm=webp&q=70&w=1600",
+          "alt": "Petani bersama ternak di hamparan lahan hijau",
+          "width": 2400,
+          "height": 1350,
+          "caption": "Bentang visual yang membangun konteks rantai pasok."
+        }
+      ],
+      "scope": [
+        "Riset dan naskah",
+        "Produksi lapangan",
+        "Pascaproduksi",
+        "Adaptasi kanal"
+      ],
+      "sections": [
+        {
+          "id": "challenge",
+          "title": "Tantangan",
+          "body": [
+            "Klien membutuhkan cerita yang jujur tentang praktik pertanian mitranya tanpa berubah menjadi materi promosi yang terasa dibuat-buat.",
+            "Lokasi pengambilan gambar tersebar di wilayah dengan akses jalan terbatas dan jadwal panen yang tidak dapat diatur ulang."
+          ]
+        },
+        {
+          "id": "approach",
+          "title": "Pendekatan",
+          "body": [
+            "Riset lapangan dilakukan tiga minggu sebelum produksi untuk memilih tokoh yang ceritanya benar-benar mewakili proses kerja sehari-hari.",
+            "Naskah disusun terbuka: alur ditentukan, tetapi dialog dibiarkan berkembang dari wawancara agar nada bicaranya tetap wajar."
+          ]
+        },
+        {
+          "id": "execution",
+          "title": "Eksekusi",
+          "body": [
+            "Produksi berjalan sepuluh hari dengan tim ringkas agar kehadiran kamera tidak mengubah ritme kerja narasumber.",
+            "Hasil akhir diserahkan dalam versi utuh dua puluh menit, ringkasan tiga menit untuk kanal korporat, dan sembilan potongan pendek untuk media sosial."
+          ]
+        }
+      ],
+      "impact": [
+        { "id": "duration", "label": "Durasi film utama", "value": "20 menit" },
+        { "id": "shootdays", "label": "Hari produksi", "value": "10" },
+        { "id": "cutdowns", "label": "Versi turunan", "value": "10" }
+      ],
+      "seo": {
+        "title": "Film Dokumenter Rantai Pasok",
+        "description": "Studi kasus produksi film dokumenter rantai pasok pertanian di Sulawesi Selatan untuk laporan keberlanjutan tahunan, dikerjakan oleh Dsynergy."
+      }
+    },
+    {
+      "slug": "konferensi-tahunan-institusi-keuangan",
+      "title": "Konferensi Tahunan Institusi Keuangan",
+      "client": "Institusi keuangan nasional",
+      "category": "Manajemen Acara",
+      "year": "2024",
+      "location": "Jakarta",
+      "summary": "Konferensi dua hari untuk seribu dua ratus peserta dengan lima ruang paralel, penyiaran daring, dan standar keamanan tamu tingkat tinggi.",
+      "cover": {
+        "id": "conference-listening-audience",
+        "url": "https://images.unsplash.com/photo-1769798643237-8642a3fbe5bc?auto=format&fit=crop&fm=webp&q=70&w=1600",
+        "alt": "Audiens profesional menyimak sesi konferensi",
+        "width": 2400,
+        "height": 1800,
+        "caption": "Referensi suasana sesi utama dan keterlibatan peserta."
+      },
+      "assets": [
+        {
+          "id": "conference-event-audience",
+          "url": "https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&fm=webp&q=70&w=1600",
+          "alt": "Peserta memenuhi ruang konferensi dengan layar panggung",
+          "width": 1800,
+          "height": 2250,
+          "caption": "Skala ruang dan pola sirkulasi audiens."
+        },
+        {
+          "id": "conference-keynote-stage",
+          "url": "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&fm=webp&q=70&w=1600",
+          "alt": "Pembicara menyampaikan presentasi di panggung konferensi",
+          "width": 2400,
+          "height": 1350,
+          "caption": "Komposisi panggung, layar, dan fokus pembicara."
+        }
+      ],
+      "scope": [
+        "Perencanaan acara",
+        "Manajemen vendor",
+        "Produksi panggung",
+        "Penyiaran daring"
+      ],
+      "sections": [
+        {
+          "id": "challenge",
+          "title": "Tantangan",
+          "body": [
+            "Susunan acara melibatkan pembicara dengan protokol keamanan berbeda, sehingga alur kedatangan dan ruang tunggu harus dipisahkan tanpa memutus jadwal.",
+            "Sesi paralel berlangsung serentak di lima ruang dan seluruhnya harus tersedia bagi peserta daring dengan kualitas yang setara."
+          ]
+        },
+        {
+          "id": "approach",
+          "title": "Pendekatan",
+          "body": [
+            "Kami menyusun satu susunan acara induk yang mengikat seluruh ruang, vendor, dan tim penyiaran pada satu sumber waktu yang sama.",
+            "Setiap ruang mendapat regu teknis mandiri dengan jalur komunikasi terpisah agar keterlambatan di satu ruang tidak merambat ke ruang lain."
+          ]
+        },
+        {
+          "id": "execution",
+          "title": "Eksekusi",
+          "body": [
+            "Gladi penuh dijalankan sehari sebelumnya, termasuk simulasi perpindahan pembicara dan pengujian jalur cadangan penyiaran.",
+            "Selama acara, ruang kendali pusat memantau kelima ruang dan mencatat setiap penyimpangan jadwal untuk laporan pascaacara."
+          ]
+        }
+      ],
+      "impact": [
+        { "id": "attendees", "label": "Peserta hadir", "value": "1.200" },
+        { "id": "rooms", "label": "Ruang paralel", "value": "5" },
+        { "id": "ontime", "label": "Sesi tepat waktu", "value": "98%" }
+      ],
+      "seo": {
+        "title": "Konferensi Tahunan Institusi Keuangan",
+        "description": "Studi kasus penyelenggaraan konferensi dua hari untuk seribu dua ratus peserta dengan lima ruang paralel dan penyiaran daring oleh Dsynergy."
+      }
+    },
+    {
+      "slug": "kampanye-ramadan-multikanal",
+      "title": "Kampanye Ramadan Multikanal",
+      "client": "Merek perawatan tubuh",
+      "category": "Kampanye Merek",
+      "year": "2023",
+      "location": "Nasional",
+      "summary": "Kampanye Ramadan enam minggu yang menghubungkan film utama, konten harian kanal sosial, dan program ritel dalam satu alur cerita.",
+      "cover": {
+        "id": "ramadan-product-stage",
+        "url": "https://images.unsplash.com/photo-1773000129212-3546d5e083cd?auto=format&fit=crop&fm=webp&q=70&w=1600",
+        "alt": "Produk perawatan tubuh pada panggung geometris merah dan oranye",
+        "width": 2400,
+        "height": 1800,
+        "caption": "Referensi key visual produk dengan palet hangat."
+      },
+      "assets": [
+        {
+          "id": "ramadan-product-still-life",
+          "url": "https://images.unsplash.com/photo-1786539880151-d4464139147a?auto=format&fit=crop&fm=webp&q=70&w=1600",
+          "alt": "Produk perawatan tubuh dan aksesori pada kain bernuansa netral",
+          "width": 1800,
+          "height": 2250,
+          "caption": "Arah still life untuk materi konten harian."
+        },
+        {
+          "id": "ramadan-campaign-display",
+          "url": "https://images.unsplash.com/photo-1774351270283-d2549cfa0c26?auto=format&fit=crop&fm=webp&q=70&w=1600",
+          "alt": "Visual kampanye kecantikan berukuran besar di ruang publik",
+          "width": 2400,
+          "height": 1350,
+          "caption": "Referensi penerapan visual kampanye pada media luar ruang."
+        }
+      ],
+      "scope": [
+        "Platform kampanye",
+        "Produksi film",
+        "Konten kanal sosial",
+        "Program ritel"
+      ],
+      "sections": [
+        {
+          "id": "challenge",
+          "title": "Tantangan",
+          "body": [
+            "Kategori perawatan tubuh dipenuhi kampanye Ramadan dengan nada yang nyaris seragam, sehingga daya ingat terhadap merek rendah.",
+            "Klien membutuhkan kampanye yang tetap relevan selama enam minggu penuh, bukan hanya pada pekan pertama."
+          ]
+        },
+        {
+          "id": "approach",
+          "title": "Pendekatan",
+          "body": [
+            "Kami membangun satu cerita berkelanjutan yang terbagi ke dalam babak mingguan, sehingga audiens memiliki alasan untuk kembali.",
+            "Materi ritel dan konten harian dirancang sebagai bagian dari cerita yang sama, bukan turunan visual dari film utamanya."
+          ]
+        },
+        {
+          "id": "execution",
+          "title": "Eksekusi",
+          "body": [
+            "Seluruh materi enam minggu diproduksi dalam dua rangkaian pengambilan gambar sebelum kampanye dimulai untuk menjaga kendali kualitas dan biaya.",
+            "Kalender publikasi disesuaikan mingguan berdasarkan respons audiens, dengan cadangan materi yang sudah disiapkan sejak awal."
+          ]
+        }
+      ],
+      "impact": [
+        { "id": "duration", "label": "Durasi kampanye", "value": "6 minggu" },
+        { "id": "assets", "label": "Materi diproduksi", "value": "84" },
+        { "id": "engagement", "label": "Kenaikan interaksi kanal", "value": "2,3x" }
+      ],
+      "seo": {
+        "title": "Kampanye Ramadan Multikanal",
+        "description": "Studi kasus kampanye Ramadan enam minggu untuk merek perawatan tubuh yang menghubungkan film utama, konten sosial, dan program ritel."
+      }
+    }
+  ]
+}

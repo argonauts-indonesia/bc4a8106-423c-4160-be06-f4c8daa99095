@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200"><g transform="translate(150,85)">
+<polygon points="450.00,50.00 454.95,71.05 476.00,76.00 454.95,80.95 450.00,102.00 445.05,80.95 424.00,76.00 445.05,71.05" fill="#CFA23A"/>
+<!-- clear gap between star and mast/sails -->
+<!-- Sails -->
+<path d="M450 136 C420 205 354 282 270 398 C328 352 382 334 414 344 C441 353 453 381 445 424 C454 332 456 227 450 136 Z" fill="#0D1B2A"/>
+<path d="M465 137 C490 220 552 308 684 405 C621 361 557 340 503 343 C485 344 473 348 463 356 C472 296 474 215 465 137 Z" fill="#CFA23A"/>
+<!-- Crew: five people with zero visible gap between torsos -->
+<g>
+<circle cx="332" cy="456" r="25" fill="#0D1B2A"/><path d="M294 540 V497 C294 470 310 461 332 461 C354 461 370 470 370 497 V540 Z" fill="#0D1B2A"/>
+<circle cx="391" cy="449" r="27" fill="#1E3A5F"/><path d="M354 540 V492 C354 465 371 456 391 456 C412 456 429 465 429 492 V540 Z" fill="#1E3A5F"/>
+<circle cx="450" cy="442" r="29" fill="#4A6998"/><path d="M414 542 V487 C414 460 431 451 450 451 C470 451 486 460 486 487 V542 Z" fill="#4A6998"/>
+<circle cx="509" cy="449" r="27" fill="#1E3A5F"/><path d="M471 540 V492 C471 465 488 456 509 456 C529 456 546 465 546 492 V540 Z" fill="#1E3A5F"/>
+<circle cx="568" cy="456" r="25" fill="#CFA23A"/><path d="M530 540 V497 C530 470 546 461 568 461 C590 461 606 470 606 497 V540 Z" fill="#CFA23A"/>
+</g>
+<!-- Hull -->
+<path d="M242 538 C312 565 383 578 450 578 C518 578 588 565 658 538 C645 597 615 647 565 681 C515 715 385 715 335 681 C285 647 255 597 242 538 Z" fill="#0D1B2A"/>
+<!-- circuits -->
+<g fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M290 606 H346 L369 626"/><circle cx="290" cy="606" r="6" fill="#FFFFFF" stroke="none"/><circle cx="369" cy="626" r="6" fill="#FFFFFF" stroke="none"/>
+<path d="M300 636 H338 L360 654"/><circle cx="300" cy="636" r="6" fill="#FFFFFF" stroke="none"/><circle cx="360" cy="654" r="6" fill="#FFFFFF" stroke="none"/>
+<path d="M610 606 H554 L531 626"/><circle cx="610" cy="606" r="6" fill="#FFFFFF" stroke="none"/><circle cx="531" cy="626" r="6" fill="#FFFFFF" stroke="none"/>
+<path d="M600 636 H562 L540 654"/><circle cx="600" cy="636" r="6" fill="#FFFFFF" stroke="none"/><circle cx="540" cy="654" r="6" fill="#FFFFFF" stroke="none"/>
+</g>
+<!-- centered code symbol -->
+<g fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M426 615 L398 640 L426 665"/><path d="M474 615 L502 640 L474 665"/><path d="M461 608 L439 672"/></g>
+<!-- waves -->
+<path d="M205 729 C286 691 359 698 432 727 C504 756 575 757 648 725 C718 695 778 694 824 715 C754 708 697 722 630 749 C546 783 453 783 368 749 C302 723 251 711 205 729 Z" fill="#4A6998"/>
+<path d="M269 786 C342 758 412 762 483 789 C555 816 631 816 705 787 C758 767 807 767 846 781 C773 778 717 792 656 816 C569 850 481 849 397 821 C343 802 302 792 269 786 Z" fill="#0D1B2A"/>
+</g></svg>

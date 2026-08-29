@@ -1,0 +1,192 @@
+{
+  "brand": {
+    "name": "Dsynergy",
+    "legalName": "PT Dsynergy Kreasi Indonesia",
+    "tagline": "Ide yang bekerja, eksekusi yang terasa.",
+    "descriptor": "Agensi periklanan, rumah produksi, dan penyelenggara acara yang merancang pengalaman merek dari gagasan hingga hari pelaksanaan."
+  },
+  "navigation": [
+    {
+      "id": "home",
+      "label": "Beranda",
+      "href": "/"
+    },
+    {
+      "id": "about",
+      "label": "Tentang",
+      "href": "/about"
+    },
+    {
+      "id": "services",
+      "label": "Layanan",
+      "href": "/services"
+    },
+    {
+      "id": "works",
+      "label": "Karya",
+      "href": "/works"
+    },
+    {
+      "id": "contact",
+      "label": "Kontak",
+      "href": "/contact"
+    }
+  ],
+  "headerAction": {
+    "id": "brief",
+    "label": "Mulai Proyek",
+    "href": "/contact"
+  },
+  "footer": {
+    "description": "Dsynergy menggabungkan strategi merek, produksi audio visual, dan penyelenggaraan acara dalam satu tim yang bertanggung jawab penuh atas hasil akhir.",
+    "groups": [
+      {
+        "id": "company",
+        "label": "Perusahaan",
+        "links": [
+          {
+            "id": "about",
+            "label": "Tentang Kami",
+            "href": "/about"
+          },
+          {
+            "id": "services",
+            "label": "Layanan",
+            "href": "/services"
+          },
+          {
+            "id": "works",
+            "label": "Karya",
+            "href": "/works"
+          },
+          {
+            "id": "contact",
+            "label": "Kontak",
+            "href": "/contact"
+          }
+        ]
+      },
+      {
+        "id": "capabilities",
+        "label": "Kapabilitas",
+        "links": [
+          {
+            "id": "brand-campaign",
+            "label": "Kampanye Merek",
+            "href": "/services#brand-campaign"
+          },
+          {
+            "id": "film-production",
+            "label": "Produksi Film",
+            "href": "/services#film-production"
+          },
+          {
+            "id": "brand-experience",
+            "label": "Pengalaman Merek",
+            "href": "/services#brand-experience"
+          },
+          {
+            "id": "event-management",
+            "label": "Manajemen Acara",
+            "href": "/services#event-management"
+          }
+        ]
+      },
+      {
+        "id": "contact",
+        "label": "Hubungi",
+        "links": [
+          {
+            "id": "email",
+            "label": "halo@dsynergy.co.id",
+            "href": "mailto:halo@dsynergy.co.id"
+          },
+          {
+            "id": "phone",
+            "label": "+62 812 3456 7891",
+            "href": "tel:+6281234567891"
+          },
+          {
+            "id": "career",
+            "label": "Karier",
+            "href": "mailto:karier@dsynergy.co.id"
+          }
+        ]
+      }
+    ],
+    "copyrightTemplate": "© {year} PT Dsynergy. Seluruh hak cipta dilindungi."
+  },
+  "contact": {
+    "channels": [
+      {
+        "id": "email",
+        "label": "Surel umum",
+        "value": "halo@dsynergy.co.id",
+        "href": "mailto:halo@dsynergy.co.id"
+      },
+      {
+        "id": "new-business",
+        "label": "Peluang kerja sama",
+        "value": "brief@dsynergy.co.id",
+        "href": "mailto:brief@dsynergy.co.id"
+      },
+      {
+        "id": "phone",
+        "label": "Telepon kantor",
+        "value": "+62 812 3456 7891",
+        "href": "tel:+6281234567891"
+      },
+      {
+        "id": "whatsapp",
+        "label": "WhatsApp bisnis",
+        "value": "+62 812 3456 7891",
+        "href": "https://wa.me/6281234567891"
+      }
+    ],
+    "offices": [
+      {
+        "id": "jakarta",
+        "name": "Kantor Jakarta",
+        "addressLines": [
+          "APL Tower, Jl. Letjen S. Parman No.28",
+          "RT.12/RW.6, Tj. Duren Sel., Kec. Grogol petamburan",
+          "Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11470"
+        ],
+        "hours": "Senin – Jumat, 09.00 – 18.00 WIB"
+      },
+      {
+        "id": "salatiga",
+        "name": "Studio Salatiga",
+        "addressLines": [
+          "Jl. Dr. O. Notohamidjojo No.1 - 10",
+          "Blotongan, Kec. Sidorejo",
+          "Kota Salatiga, Jawa Tengah 50715"
+        ],
+        "hours": "Senin – Jumat, 09.00 – 17.00 WIB"
+      }
+    ]
+  },
+  "social": [
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "href": "https://www.instagram.com/dsynergy.id"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/company/dsynergy-id"
+    },
+    {
+      "id": "youtube",
+      "label": "YouTube",
+      "href": "https://www.youtube.com/@dsynergy"
+    }
+  ],
+  "seo": {
+    "siteName": "Dsynergy",
+    "locale": "id_ID",
+    "title": "Dsynergy — Agensi Kreatif, Rumah Produksi, dan Event Organizer",
+    "description": "Dsynergy merancang kampanye merek, produksi audio visual, dan pengalaman acara di Indonesia — dari strategi, produksi, hingga pelaksanaan di lapangan."
+  }
+}

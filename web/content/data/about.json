@@ -1,0 +1,124 @@
+{
+  "seo": {
+    "title": "Tentang Kami",
+    "description": "Dsynergy adalah agensi kreatif dan rumah produksi di Indonesia yang menyatukan strategi merek, produksi audio visual, dan penyelenggaraan acara dalam satu tim."
+  },
+  "hero": {
+    "eyebrow": "Tentang Kami",
+    "title": "Studio yang dibangun agar ide tidak kehilangan bentuk saat dieksekusi.",
+    "description": "Dsynergy berdiri pada 2013 dari keresahan sederhana: gagasan yang kuat sering melemah ketika berpindah tangan antara perencana, produser, dan tim lapangan. Kami membangun tim yang tidak perlu berpindah tangan.",
+    "primaryAction": {
+      "id": "works",
+      "label": "Lihat Karya",
+      "href": "/works"
+    },
+    "secondaryAction": {
+      "id": "contact",
+      "label": "Hubungi Kami",
+      "href": "/contact"
+    }
+  },
+  "story": {
+    "eyebrow": "Perjalanan",
+    "title": "Dari studio produksi kecil menjadi mitra pelaksana berskala nasional.",
+    "body": [
+      "Kami memulai sebagai tim produksi berisi tujuh orang yang mengerjakan video profil perusahaan di Jakarta. Permintaan klien kemudian bergerak lebih jauh: bukan hanya materi, tetapi juga strategi yang melatarinya dan acara yang menghidupkannya.",
+      "Alih-alih menyerahkan bagian itu ke pihak lain, kami membangun kemampuannya di dalam. Divisi strategi lahir pada 2016, diikuti tim pengalaman merek dan manajemen acara yang kini menangani pelaksanaan di lebih dari tiga puluh kota.",
+      "Hari ini Dsynergy tetap dijalankan dengan cara yang sama seperti awal berdiri: satu tim yang hadir dari rapat pertama sampai hari pelaksanaan, dan bertanggung jawab atas apa yang benar-benar dirasakan audiens."
+    ]
+  },
+  "values": {
+    "eyebrow": "Prinsip",
+    "title": "Empat hal yang tidak kami kompromikan.",
+    "description": "Prinsip ini menentukan cara kami memilih proyek, menyusun tim, dan mengambil keputusan ketika jadwal menekan.",
+    "items": [
+      {
+        "id": "clarity",
+        "title": "Kejelasan sebelum keindahan",
+        "description": "Setiap keputusan visual harus dapat dijelaskan tujuannya. Estetika yang tidak menyampaikan apa pun hanya menambah biaya."
+      },
+      {
+        "id": "craft",
+        "title": "Ketelitian pengerjaan",
+        "description": "Detail teknis produksi, tata suara, dan penataan panggung diperlakukan sama seriusnya dengan gagasan besarnya."
+      },
+      {
+        "id": "accountability",
+        "title": "Tanggung jawab penuh",
+        "description": "Satu penanggung jawab proyek dari awal hingga akhir. Tidak ada pekerjaan yang hilang di antara divisi."
+      },
+      {
+        "id": "partnership",
+        "title": "Kemitraan jangka panjang",
+        "description": "Kami menolak pekerjaan yang tidak dapat kami jalankan dengan standar yang sama, meskipun secara komersial menarik."
+      }
+    ]
+  },
+  "capabilities": {
+    "eyebrow": "Struktur Tim",
+    "title": "Empat kelompok kerja dalam satu ruang.",
+    "description": "Struktur ini membuat keputusan kreatif, biaya, dan kelayakan teknis dibicarakan pada waktu yang sama.",
+    "items": [
+      {
+        "id": "strategy",
+        "title": "Strategi & Perencanaan",
+        "description": "Perencana merek dan analis kanal yang menyiapkan dasar setiap kampanye."
+      },
+      {
+        "id": "creative",
+        "title": "Kreatif & Desain",
+        "description": "Penulis, pengarah seni, dan desainer ruang yang menerjemahkan strategi menjadi bentuk."
+      },
+      {
+        "id": "production",
+        "title": "Produksi Audio Visual",
+        "description": "Sutradara, produser, dan tim pascaproduksi dengan perangkat produksi sendiri."
+      },
+      {
+        "id": "operations",
+        "title": "Operasional Acara",
+        "description": "Manajer acara, koordinator lapangan, dan tim teknis panggung di seluruh Indonesia."
+      }
+    ]
+  },
+  "stats": [
+    {
+      "id": "founded",
+      "label": "Tahun berdiri",
+      "value": "2013",
+      "description": "Berbasis di Jakarta dengan studio pendukung di Salatiga."
+    },
+    {
+      "id": "team",
+      "label": "Tim inti",
+      "value": "65",
+      "description": "Strategi, kreatif, produksi, dan operasional acara."
+    },
+    {
+      "id": "clients",
+      "label": "Klien berulang",
+      "value": "78%",
+      "description": "Proporsi klien yang kembali bekerja sama dalam tiga tahun terakhir."
+    },
+    {
+      "id": "cities",
+      "label": "Kota pelaksanaan",
+      "value": "34",
+      "description": "Didukung jaringan mitra produksi dan vendor lokal."
+    }
+  ],
+  "cta": {
+    "title": "Ingin mengenal cara kerja kami lebih dekat?",
+    "description": "Kami dapat memaparkan proses, struktur biaya, dan contoh pelaksanaan proyek yang paling mendekati kebutuhan Anda.",
+    "primaryAction": {
+      "id": "contact",
+      "label": "Jadwalkan Pertemuan",
+      "href": "/contact"
+    },
+    "secondaryAction": {
+      "id": "services",
+      "label": "Lihat Layanan",
+      "href": "/services"
+    }
+  }
+}

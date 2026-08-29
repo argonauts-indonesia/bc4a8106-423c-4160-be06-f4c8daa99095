@@ -1,0 +1,106 @@
+{
+  "seo": {
+    "title": "Layanan",
+    "description": "Kampanye merek, produksi film dan konten, pengalaman merek, serta manajemen acara — dirancang dan dijalankan oleh satu tim Dsynergy."
+  },
+  "hero": {
+    "eyebrow": "Layanan",
+    "title": "Kemampuan yang dirangkai sesuai kebutuhan, bukan paket yang dipaksakan.",
+    "description": "Kami memulai dari tujuan bisnis Anda, lalu menentukan kombinasi kemampuan yang paling masuk akal untuk mencapainya dalam batas waktu dan anggaran yang tersedia.",
+    "primaryAction": { "id": "brief", "label": "Diskusikan Kebutuhan", "href": "/contact" },
+    "secondaryAction": { "id": "works", "label": "Lihat Karya", "href": "/works" }
+  },
+  "services": {
+    "eyebrow": "Kapabilitas",
+    "title": "Empat lini kerja utama.",
+    "description": "Setiap lini memiliki tim inti sendiri dan dapat digabungkan dalam satu proyek dengan satu penanggung jawab.",
+    "items": [
+      {
+        "id": "brand-campaign",
+        "title": "Kampanye Merek",
+        "summary": "Menerjemahkan tujuan bisnis menjadi gagasan komunikasi yang konsisten di seluruh titik sentuh, dari materi peluncuran hingga aktivasi di lapangan.",
+        "deliverables": [
+          "Riset pasar dan penajaman positioning",
+          "Platform ide dan narasi kampanye",
+          "Materi kunci untuk kanal digital dan luar ruang",
+          "Rencana kanal dan kalender publikasi",
+          "Pengukuran hasil dan rekomendasi lanjutan"
+        ]
+      },
+      {
+        "id": "film-production",
+        "title": "Produksi Film & Konten",
+        "summary": "Rumah produksi internal untuk film iklan, profil perusahaan, dokumenter merek, serta konten berkelanjutan untuk kanal sosial.",
+        "deliverables": [
+          "Pengembangan naskah dan papan cerita",
+          "Pengarahan sutradara dan pemilihan pemeran",
+          "Produksi lapangan multikamera",
+          "Penyuntingan, gradasi warna, dan penataan suara",
+          "Adaptasi format untuk setiap kanal distribusi"
+        ]
+      },
+      {
+        "id": "brand-experience",
+        "title": "Pengalaman Merek",
+        "summary": "Merancang ruang, alur pengunjung, dan interaksi yang membuat merek dapat dirasakan secara langsung, bukan sekadar dilihat.",
+        "deliverables": [
+          "Konsep ruang dan desain tiga dimensi",
+          "Perancangan alur dan titik interaksi pengunjung",
+          "Produksi instalasi dan properti panggung",
+          "Integrasi teknologi tampilan dan tata cahaya",
+          "Dokumentasi dan pemanfaatan ulang materi"
+        ]
+      },
+      {
+        "id": "event-management",
+        "title": "Manajemen Acara",
+        "summary": "Perencanaan dan pelaksanaan acara korporat, peluncuran produk, konferensi, dan pertunjukan dengan kendali penuh atas jadwal, vendor, dan risiko.",
+        "deliverables": [
+          "Perencanaan konsep, anggaran, dan lini masa",
+          "Kurasi dan pengelolaan vendor lokal",
+          "Manajemen teknis panggung, suara, dan cahaya",
+          "Koordinasi lapangan dan susunan acara",
+          "Mitigasi risiko, perizinan, dan laporan pascaacara"
+        ]
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "Proses",
+    "title": "Lima tahap yang selalu kami lalui.",
+    "description": "Tahapan ini menjaga transparansi keputusan dan mencegah kejutan biaya menjelang hari pelaksanaan.",
+    "steps": [
+      {
+        "id": "discovery",
+        "title": "Pemahaman",
+        "description": "Kami memetakan tujuan bisnis, audiens, batasan anggaran, dan tolok ukur keberhasilan sebelum membicarakan ide."
+      },
+      {
+        "id": "strategy",
+        "title": "Strategi",
+        "description": "Temuan diringkas menjadi satu arah komunikasi yang dapat dipertahankan di seluruh kanal dan format."
+      },
+      {
+        "id": "creative",
+        "title": "Pengembangan Kreatif",
+        "description": "Gagasan dikembangkan bersama tim produksi agar kelayakan teknis dan biaya diketahui sejak awal."
+      },
+      {
+        "id": "production",
+        "title": "Produksi",
+        "description": "Pengambilan gambar, pembangunan instalasi, dan persiapan acara berjalan dengan satu jadwal terpadu."
+      },
+      {
+        "id": "delivery",
+        "title": "Pelaksanaan & Evaluasi",
+        "description": "Kami mendampingi hari pelaksanaan, mengukur hasil, lalu menyerahkan dokumentasi dan rekomendasi lanjutan."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Belum yakin kombinasi layanan yang Anda butuhkan?",
+    "description": "Ceritakan tujuan dan batasan Anda. Kami akan menyusun rekomendasi lingkup kerja beserta tahapannya tanpa biaya.",
+    "primaryAction": { "id": "contact", "label": "Hubungi Kami", "href": "/contact" },
+    "secondaryAction": { "id": "works", "label": "Tinjau Karya", "href": "/works" }
+  }
+}

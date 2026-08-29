@@ -1,0 +1,35 @@
+{
+  "seo": {
+    "title": "Karya",
+    "description": "Kumpulan kampanye merek, produksi film, pengalaman merek, dan acara korporat yang dirancang dan dijalankan oleh Dsynergy."
+  },
+  "hero": {
+    "eyebrow": "Karya",
+    "title": "Pekerjaan yang hasilnya diuji di hari pelaksanaan.",
+    "description": "Sebagian besar proyek kami terikat perjanjian kerahasiaan, sehingga identitas klien ditampilkan sebagai kategori industri. Lingkup kerja, pendekatan, dan hasilnya kami paparkan apa adanya.",
+    "primaryAction": {
+      "id": "contact",
+      "label": "Diskusikan Proyek",
+      "href": "/contact"
+    }
+  },
+  "index": {
+    "eyebrow": "Beberapa Karya Kami",
+    "title": "Pilihan proyek 2023 hingga 2025.",
+    "description": "Diurutkan dari yang terbaru. Pilih satu proyek untuk membaca tantangan, pendekatan, dan hasilnya."
+  },
+  "cta": {
+    "title": "Proyek Anda berikutnya bisa masuk daftar ini.",
+    "description": "Ceritakan kebutuhan, jadwal, dan batasan anggaran Anda. Kami akan menyusun pendekatan yang realistis untuk dijalankan.",
+    "primaryAction": {
+      "id": "contact",
+      "label": "Mulai Percakapan",
+      "href": "/contact"
+    },
+    "secondaryAction": {
+      "id": "services",
+      "label": "Lihat Layanan",
+      "href": "/services"
+    }
+  }
+}
